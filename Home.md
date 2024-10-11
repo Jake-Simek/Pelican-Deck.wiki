@@ -1,4 +1,4 @@
-# Welcome to the Cyberdeck Build Guide
+# Welcome to the Pelican Deck Build Guide
 
 ### Coming Soon! 🚀
 
